@@ -3,18 +3,18 @@ let
   releases = {
     x86_64-linux = {
       arch = "x86_64";
-      hash = "sha256-4FeUqEucjXokZzP/OvSeUSF6ay9+9Q61aFYg1BbmUEc=";
+      hash = "sha256-2mQI2x5vVGpxk+/C+UAJEtgBeQyemjbsJpvcOaBT4cw=";
     };
     aarch64-linux = {
       arch = "aarch64";
-      hash = "sha256-N8+0MQ2LnXzXLgE8isZInimDgY8w6bNayBWHI9gzsrc=";
+      hash = "sha256-4zMmau8ZhRD9BUetkje2vTiVM3x9EgjgtaoWgX4FdGQ=";
     };
   };
 
 in
 pkgs.stdenvNoCC.mkDerivation (finalAttrs: {
   pname = "mbx";
-  version = "2.0.1";
+  version = "2.2.0";
 
   src = pkgs.fetchurl {
     url = "https://github.com/jdx/mr-boxington/releases/download/v${finalAttrs.version}/mbx-${
